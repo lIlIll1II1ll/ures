@@ -1,0 +1,12 @@
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.wav
+*.json
+*.png
+.DS_Store
